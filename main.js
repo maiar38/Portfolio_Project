@@ -226,7 +226,18 @@ function buildNavbar() {
           <a href="#contact" class="nav-cta">Let's Talk</a>
         </nav>
         <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
-          <span></span><span></span><span></span>
+          <!-- Grid icon: closed state -->
+          <svg class="icon-menu" width="18" height="18" viewBox="0 0 18 18" fill="currentColor" aria-hidden="true">
+            <rect x="0"    y="0"    width="7.5" height="7.5" rx="1.5"/>
+            <rect x="10.5" y="0"    width="7.5" height="7.5" rx="1.5"/>
+            <rect x="0"    y="10.5" width="7.5" height="7.5" rx="1.5"/>
+            <rect x="10.5" y="10.5" width="7.5" height="7.5" rx="1.5"/>
+          </svg>
+          <!-- X icon: open state -->
+          <svg class="icon-close" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true" style="display:none;">
+            <line x1="2" y1="2"  x2="16" y2="16"/>
+            <line x1="16" y1="2" x2="2"  y2="16"/>
+          </svg>
         </button>
       </div>
     </div>
@@ -242,8 +253,13 @@ function buildNavbar() {
 }
 
 function closeMenu() {
-  document.getElementById('hamburger').classList.remove('open');
-  document.getElementById('nav-mobile').classList.remove('open');
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('nav-mobile');
+  if (!hamburger || !mobileNav) return;
+  hamburger.classList.remove('open');
+  mobileNav.classList.remove('open');
+  hamburger.querySelector('.icon-menu').style.display = 'block';
+  hamburger.querySelector('.icon-close').style.display = 'none';
 }
 
 /* ========================================================
@@ -560,10 +576,14 @@ function initNavScroll() {
 function initMobileMenu() {
   const hamburger = document.getElementById('hamburger');
   const mobileNav = document.getElementById('nav-mobile');
+  const iconMenu  = hamburger.querySelector('.icon-menu');
+  const iconClose = hamburger.querySelector('.icon-close');
 
   hamburger.addEventListener('click', () => {
-    hamburger.classList.toggle('open');
-    mobileNav.classList.toggle('open');
+    const isOpen = hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open', isOpen);
+    iconMenu.style.display  = isOpen ? 'none'  : 'block';
+    iconClose.style.display = isOpen ? 'block' : 'none';
   });
 
   // Close on outside click
