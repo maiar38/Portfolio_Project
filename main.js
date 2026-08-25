@@ -111,7 +111,10 @@ const DATA = {
         'Developed plan-aware JWT authentication and RBAC middleware; payments module uses a Factory Pattern.',
         'Deployed on a VPS with production-grade middleware: Helmet, CORS, compression, logging, ESLint, Prettier, and Husky.'
       ],
-      stack: ['Node.js', 'Express 5', 'TypeScript', 'Supabase', 'pgvector', 'OpenRouter', 'GPT-4o', 'Zod', 'Pino', 'Helmet', 'JWT']
+      stack: ['Node.js', 'Express 5', 'TypeScript', 'Supabase', 'pgvector', 'OpenRouter', 'GPT-4o', 'Zod', 'Pino', 'Helmet', 'JWT'],
+      links: [
+        { label: 'Live Platform', url: 'https://smartibram.com/', icon: 'external' }
+      ]
     },
     {
       name:     'Obstructive Sleep Apnea Monitoring System',
@@ -129,7 +132,10 @@ const DATA = {
         'Integrated AI-driven analysis for automated health reports and treatment recommendations.',
         'Applied layered architecture (Repository → Service → Controller) with Swagger API documentation.'
       ],
-      stack: ['Node.js', 'Express.js', 'MySQL', 'Sequelize', 'Firebase', 'Socket.IO', 'Redis', 'JWT', 'Swagger']
+      stack: ['Node.js', 'Express.js', 'MySQL', 'Sequelize', 'Firebase', 'Socket.IO', 'Redis', 'JWT', 'Swagger'],
+      links: [
+        { label: 'Source Code', url: 'https://github.com/fathymhmedx/backend_OPHIUC', icon: 'github' }
+      ]
     },
     {
       name:     'Ecommerce RESTful API',
@@ -147,7 +153,10 @@ const DATA = {
         'Implemented Stripe checkout with webhook-based order processing.',
         'Built core modules: cart, wishlist, coupons, reviews, orders, and multi-address support.'
       ],
-      stack: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'Redis', 'JWT', 'Stripe']
+      stack: ['Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'Redis', 'JWT', 'Stripe'],
+      links: [
+        { label: 'Source Code', url: 'https://github.com/fathymhmedx/nodejs-ecommerce-api-v1', icon: 'github' }
+      ]
     },
     {
       name:     'Express TypeScript API Template',
@@ -166,7 +175,10 @@ const DATA = {
         'Integrated Zod validation, centralized error handling, JWT-ready structure, and i18n (EN/AR).',
         'Established Git workflow with ESLint, Prettier, Husky, lint-staged, and Conventional Commits.'
       ],
-      stack: ['Node.js', 'Express.js', 'TypeScript', 'MongoDB', 'Prisma', 'Zod', 'tsyringe', 'JWT']
+      stack: ['Node.js', 'Express.js', 'TypeScript', 'MongoDB', 'Prisma', 'Zod', 'tsyringe', 'JWT'],
+      links: [
+        { label: 'Source Code', url: 'https://github.com/fathymhmedx/express-ts-api-template', icon: 'github' }
+      ]
     }
   ],
 
@@ -194,6 +206,8 @@ const DATA = {
    ======================================================== */
 const ICONS = {
   github: `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>`,
+  githubSmall: `<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>`,
+  external: `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>`,
   linkedin: `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>`,
   email: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>`,
   phone: `<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8a19.79 19.79 0 01-3.07-8.67A2 2 0 012 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14v2.92z"/></svg>`,
@@ -393,6 +407,17 @@ function buildProjects() {
     const icon    = ICONS[proj.icon] || ICONS.server;
     const highlights = proj.highlights.map(h => `<li>${h}</li>`).join('');
     const stackTags  = proj.stack.map(s => `<span class="stack-tag">${s}</span>`).join('');
+    const actionBtns = (proj.links || []).map(link => {
+      const iconSvg = link.icon === 'external' ? ICONS.external : ICONS.githubSmall;
+      return `
+        <a href="${link.url}" target="_blank" rel="noopener noreferrer" class="project-btn">
+          ${iconSvg}
+          <span>${link.label}</span>
+        </a>
+      `;
+    }).join('');
+
+    const actionsHtml = actionBtns ? `<div class="project-actions">${actionBtns}</div>` : '';
 
     return `
       <div class="project-card ${proj.featured ? 'featured' : ''}">
@@ -404,6 +429,7 @@ function buildProjects() {
         <p class="project-subtitle">${proj.subtitle}</p>
         <p class="project-desc">${proj.description}</p>
         <ul class="project-highlights">${highlights}</ul>
+        ${actionsHtml}
         <div class="project-stack">${stackTags}</div>
       </div>
     `;
